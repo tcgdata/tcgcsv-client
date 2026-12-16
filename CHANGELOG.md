@@ -1,5 +1,11 @@
 # @tcgdata/tcgcsv-client
 
+## 0.4.1
+
+### Patch Changes
+
+- [#8](https://github.com/tcgdata/tcgcsv-client/pull/8) [`397a5ab`](https://github.com/tcgdata/tcgcsv-client/commit/397a5ab74d643ed0c8ab6a6b08b4bcf8a6059266) Thanks [@raing3](https://github.com/raing3)! - Updated dependencies.
+
 ## 0.4.0
 
 ### Minor Changes
