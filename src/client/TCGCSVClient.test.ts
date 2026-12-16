@@ -11,7 +11,7 @@ describe('TCGCSVClient', () => {
   let client: TCGCSVClient;
 
   beforeAll(() => {
-    server.listen({ onUnhandledRequest: 'error' });
+    server.listen({ onUnhandledFrame: 'error' });
   });
 
   beforeEach(() => {
